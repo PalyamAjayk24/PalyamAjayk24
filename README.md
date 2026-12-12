@@ -37,6 +37,6 @@ Cybersecurity professional based in **Berlin, Germany** with **4+ years of hands
 ---
 
 ### 📫 Connect
-- **LinkedIn:** [linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/ajaykumar-palyam-287b98254/)
+- **LinkedIn:** [linkedin.com/in/ajaykumar-palyam-287b98254/]
 - **Email:** [ajayoffsec@gmail.com](mailto:ajayoffsec@gmail.com)
 - **Location:** Berlin, Germany *(Open to roles across Germany & Europe)*
