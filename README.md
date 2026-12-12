@@ -1,33 +1,42 @@
-# 👋 Hi, I'm Ajay Kumar  
+### Hi, I'm Ajaykumar Palyam 👋
+**Offensive Security Engineer | Penetration Tester | Application & AI Security**
 
-
-💻 **Penetration Tester | Application Security | Offensive Security Enthusiast**
-
-I’m a cybersecurity professional passionate about identifying vulnerabilities and securing systems through practical testing and automation. My work focuses on web, mobile, API, and infrastructure security — combining manual analysis, creative exploitation, and secure coding awareness to strengthen overall security posture.
+Cybersecurity professional based in **Berlin, Germany** with **4+ years of hands-on experience** identifying and remediating vulnerabilities across web, API, mobile, network, and AI-integrated systems. My work combines manual exploitation, source code review, threat modeling, and custom Python/Bash automation to strengthen software security across the SDLC.
 
 ---
 
-### 🧠 Skills & Expertise
-- **Web Application Security** — OWASP Top 10, authentication/authorization testing, session management, input validation, SSRF, IDOR, XSS, SQLi  
-- **API Security** — REST/GraphQL testing, authentication, rate-limiting, business-logic flaws, insecure object references  
-- **Mobile Security (Android & iOS)** — static & dynamic analysis, insecure storage, insecure inter-app communication, reverse engineering basics  
-- **Thick-Client / Desktop App Security** — binary analysis, insecure local storage, IPC, protocol reverse engineering  
-- **Network & Wi-Fi Pentesting** — Nmap, traffic analysis, rogue APs, WPA/WPA2 attacks, segmentation testing  
-- **Infrastructure / Cloud Security** — external/internal network assessments, misconfigurations, exposed services, basic cloud checks  
-- **Tools & Platforms** — Burp Suite, OWASP ZAP, Nmap, Metasploit, Wireshark, Frida, jadx, Gobuster, Nikto  
-- **Scripting & Automation** — Python, Bash — custom recon and exploitation helpers  
-- **Reporting & Remediation** — professional VAPT reports, proof-of-concept (PoC) examples, prioritized risk remediation
- 
+### 🎯 Current Focus
+- **Offensive Security & AppSec:** Web, REST/GraphQL API, Android/iOS mobile, and infrastructure penetration testing.
+- **AI & LLM Security:** Assessing AI-integrated applications and agentic workflows against OWASP Top 10 for LLM risks (prompt injection, insecure output handling, excessive agency).
+- **Secure SDLC & Code Assurance:** STRIDE threat modeling, SAST code review (Fortify), and actionable remediation engineering.
 
 ---
 
-### 🏆 Certifications & Platforms
-CEH · CRTA · OSCP *(in progress)*  
-Active on TryHackMe & HackTheBox — labs & write-ups  
+### 🛠️ Core Capabilities & Tooling
+
+| Domain | Technical Focus & Tools |
+| :--- | :--- |
+| **Web & API Pentesting** | OWASP Top 10, OWASP API Top 10, AuthN/AuthZ, IDOR, SSRF, SQLi, XSS, Business Logic, Burp Suite, OWASP ZAP |
+| **Mobile & Thick-Client** | Android & iOS static/dynamic analysis, Frida, jadx, binary & IPC analysis, protocol reverse engineering |
+| **Network & Infrastructure** | Internal/external assessments, Active Directory, Wi-Fi (WPA/WPA2), Nmap, Metasploit, Wireshark, Gobuster |
+| **AppSec, SAST & AI Security** | STRIDE Threat Modeling, SAST (Fortify), OWASP LLM Top 10, Secure SDLC / DevSecOps |
+| **Automation & Reporting** | Python, Bash, executive & technical VAPT reporting with reproducible PoCs and prioritized remediation |
+
+---
+
+### 🏆 Certifications & Labs
+- **Certifications:** CompTIA PenTest+ · CEH · CRTA · OSCP *(In Progress)*
+- **Continuous Practice:** Active on **TryHackMe** & **HackTheBox** (offensive labs & methodology notes)
+
+---
+
+### 📂 Featured Repositories
+- **[appsec-learning-path](https://github.com/PalyamAjayk24/appsec-learning-path)** — Structured Application Security roadmap covering web/API vulnerabilities, threat modeling, and secure coding.
+- **[API-Security-Assessments](https://github.com/PalyamAjayk24/API-Security-Assessments)** — Practical methodologies, checklists, and testing workflows for REST & GraphQL API security assessments.
 
 ---
 
 ### 📫 Connect
-LinkedIn: **Ajay Kumar** *(link to add later)*   
-
----
+- **LinkedIn:** [linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/ajaykumar-palyam-287b98254/)
+- **Email:** [ajayoffsec@gmail.com](mailto:ajayoffsec@gmail.com)
+- **Location:** Berlin, Germany *(Open to roles across Germany & Europe)*
